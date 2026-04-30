@@ -1,0 +1,33 @@
+{
+  "name": "democratic-navigation",
+  "version": "2.0.0",
+  "description": "Indestructible Offline Human Rights Archive - Powered by Project Nomad",
+  "scripts": {
+    "dev": "hugo server -D",
+    "build": "hugo --minify",
+    "build:offline": "./scripts/build-offline-package.sh",
+    "upload:ipfs": "./scripts/upload-to-ipfs.sh",
+    "create:torrent": "./scripts/create-torrent.sh",
+    "build:all": "npm run build && npm run build:offline && npm run upload:ipfs && npm run create:torrent"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Weini-Securenet-LLC/democratic-navigation.git"
+  },
+  "keywords": [
+    "human-rights",
+    "censorship",
+    "freedom",
+    "offline",
+    "archive",
+    "ipfs",
+    "nomad",
+    "decentralized"
+  ],
+  "author": "Democratic Navigation Community",
+  "license": "CC-BY-SA-4.0",
+  "bugs": {
+    "url": "https://github.com/Weini-Securenet-LLC/democratic-navigation/issues"
+  },
+  "homepage": "https://democratic-navigation.com"
+}

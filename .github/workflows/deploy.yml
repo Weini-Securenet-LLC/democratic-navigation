@@ -1,9 +1,11 @@
-name: Deploy to GitHub Pages
+name: Build and Deploy
 
 on:
   push:
     branches:
       - main
+    tags:
+      - 'v*'
   pull_request:
     branches:
       - main
@@ -12,7 +14,7 @@ on:
     - cron: '0 0 * * *'
 
 jobs:
-  deploy:
+  build-and-deploy:
     runs-on: ubuntu-latest
     permissions:
       contents: write
@@ -29,9 +31,19 @@ jobs:
         with:
           hugo-version: 'latest'
           extended: true
+      
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '18'
           
-      - name: Build
+      - name: Build static site
         run: hugo --minify
+      
+      - name: Build offline package
+        run: |
+          chmod +x scripts/build-offline-package.sh
+          ./scripts/build-offline-package.sh
         
       - name: Deploy to GitHub Pages
         if: github.ref == 'refs/heads/main'
@@ -40,3 +52,35 @@ jobs:
           github_token: ${{ secrets.GITHUB_TOKEN }}
           publish_dir: ./public
           cname: democratic-navigation.com
+      
+      - name: Create Release
+        if: startsWith(github.ref, 'refs/tags/v')
+        uses: softprops/action-gh-release@v1
+        with:
+          files: |
+            dist/*
+          body: |
+            ## 🗺️ Democratic Navigation Release
+            
+            **Project Nomad Architecture - Offline Human Rights Archive**
+            
+            ### 📦 Downloads
+            
+            - **Full Offline Package** (ZIP): Contains complete website, works offline
+            - **Single File** (HTML): All-in-one HTML file
+            - **Checksums** (SHA256SUMS): Verify file integrity
+            
+            ### 🌐 Access Methods
+            
+            1. **Download and extract**: Open index.html in browser
+            2. **IPFS**: Check release notes for CID
+            3. **BitTorrent**: Torrent file included
+            
+            ### 📖 Documentation
+            
+            - [Quick Start Guide](https://github.com/Weini-Securenet-LLC/democratic-navigation#quick-start)
+            - [Project Nomad Architecture](https://github.com/Weini-Securenet-LLC/democratic-navigation/blob/main/docs/PROJECT_NOMAD.md)
+            
+            ---
+            
+            **© 2026 Democratic Navigation Community | Powered by Project Nomad**
