@@ -1,0 +1,57 @@
+baseURL = "https://democratic-navigation.com"
+languageCode = "zh"
+defaultContentLanguage = "zh"
+title = "Democratic Navigation | 民主导航"
+theme = ["democratic-nav"]
+enableInlineShortcodes = true
+preserveTaxonomyNames = true
+disablePathToLower = true
+hasCJKLanguage = true
+
+[params]
+  author = "Democratic Navigation Community"
+  description = "Community-curated knowledge portal for information freedom | 社区策展的知识门户，为信息自由而生"
+  keywords = "censorship, freedom, information, democracy, human rights, VPN, proxy"
+  
+[params.logo]
+  url = "/images/logo.svg"
+  width = 50
+  height = 50
+
+[params.social]
+  github = "https://github.com/Weini-Securenet-LLC/democratic-navigation"
+  telegram = "https://t.me/democratic_nav"
+  email = "weinidaohang@proton.me"
+
+[params.search]
+  enable = true
+
+[params.darkmode]
+  enable = true
+  default = true
+
+[languages]
+  [languages.zh]
+    languageName = "中文"
+    weight = 1
+    title = "民主导航"
+    
+  [languages.en]
+    languageName = "English"
+    weight = 2
+    title = "Democratic Navigation"
+    
+  [languages.fa]
+    languageName = "فارسی"
+    weight = 3
+    title = "ناوبری دموکراتیک"
+    
+  [languages.ar]
+    languageName = "العربية"
+    weight = 4
+    title = "التنقل الديمقراطي"
+
+[markup]
+  [markup.goldmark]
+    [markup.goldmark.renderer]
+      unsafe = true

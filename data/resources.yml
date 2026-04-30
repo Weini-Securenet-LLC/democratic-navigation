@@ -1,0 +1,225 @@
+# Democratic Navigation - Resources Database
+# 民主导航 - 资源数据库
+
+---
+
+# 独立媒体 | Independent Media
+- category: 独立媒体
+  category_en: Independent Media
+  category_fa: رسانه های مستقل
+  category_ar: وسائل الإعلام المستقلة
+  icon: fa-newspaper
+  resources:
+    - title: 自由亚洲电台中文
+      title_en: Radio Free Asia - Mandarin
+      title_fa: رادیو آسیای آزاد - ماندارین
+      title_ar: إذاعة آسيا الحرة - الماندرين
+      url: https://www.rfa.org/mandarin
+      description: 长期关注中文世界公共事务、人权议题与区域动态的重要来源
+      description_en: Long-running source covering public affairs, human rights, and regional developments
+      logo: https://www.rfa.org/favicon.ico
+      status: restricted
+      status_text: 部分受限
+      status_text_en: Partially Restricted
+      languages:
+        - zh
+      updated: 2026-04-30
+      
+    - title: BBC 中文
+      title_en: BBC Chinese
+      title_fa: بی‌بی‌سی چینی
+      title_ar: بي بي سي الصينية
+      url: https://www.bbc.com/zhongwen/simp
+      description: 国际新闻与深度报道
+      description_en: International news and in-depth reporting
+      logo: https://www.bbc.com/favicon.ico
+      status: blocked
+      status_text: 高度受限
+      status_text_en: Heavily Restricted
+      languages:
+        - zh
+      mirrors:
+        - https://www.bbc.co.uk/zhongwen/simp
+      updated: 2026-04-30
+      
+    - title: 美国之音中文网
+      title_en: VOA Chinese
+      title_fa: صدای آمریکا - چینی
+      title_ar: صوت أمريكا الصينية
+      url: https://www.voachinese.com/
+      description: 国际新闻、访谈与公共事务报道
+      description_en: International news, interviews, and public affairs
+      logo: https://www.voachinese.com/favicon.ico
+      status: blocked
+      status_text: 高度受限
+      status_text_en: Heavily Restricted  
+      languages:
+        - zh
+      updated: 2026-04-30
+
+# 知识与工具 | Knowledge & Tools      
+- category: 知识与工具
+  category_en: Knowledge & Tools
+  category_fa: دانش و ابزارها
+  category_ar: المعرفة والأدوات
+  icon: fa-tools
+  resources:
+    - title: 维基百科
+      title_en: Wikipedia
+      title_fa: ویکی‌پدیا
+      title_ar: ويكيبيديا
+      url: https://www.wikipedia.org/
+      description: 自由的百科全书
+      description_en: The free encyclopedia
+      logo: https://www.wikipedia.org/static/favicon/wikipedia.ico
+      status: blocked
+      status_text: 部分语言受限
+      status_text_en: Partially Blocked
+      languages:
+        - zh
+        - en
+        - fa
+        - ar
+      updated: 2026-04-30
+      
+    - title: Internet Archive
+      title_en: Internet Archive
+      title_fa: آرشیو اینترنت
+      title_ar: أرشيف الإنترنت
+      url: https://archive.org/
+      description: 重要网页与资料的长期备份
+      description_en: Long-term backup of important webpages and materials
+      logo: https://archive.org/favicon.ico
+      status: accessible
+      status_text: 可访问
+      status_text_en: Accessible
+      languages:
+        - en
+      updated: 2026-04-30
+
+# 翻墙工具 | Circumvention Tools
+- category: 翻墙工具
+  category_en: Circumvention Tools
+  category_fa: ابزارهای دور زدن سانسور
+  category_ar: أدوات تجاوز الرقابة
+  icon: fa-unlock
+  resources:
+    - title: Weini Quantum Proxy
+      title_en: Weini Quantum Proxy
+      title_fa: پروکسی کوانتوم وینی
+      title_ar: وكيل كوانتوم ويني
+      url: https://github.com/Weini-Securenet-LLC/weini-quantum-proxy
+      description: 开源的跨平台代理解决方案
+      description_en: Open-source cross-platform proxy solution
+      logo: https://github.com/Weini-Securenet-LLC.png
+      status: accessible
+      status_text: 完全开源
+      status_text_en: Fully Open Source
+      languages:
+        - zh
+        - en
+        - fa
+        - ar
+      updated: 2026-04-30
+      featured: true
+      
+    - title: Tor Project
+      title_en: Tor Project
+      title_fa: پروژه تور
+      title_ar: مشروع تور
+      url: https://www.torproject.org/
+      description: 匿名浏览和隐私保护
+      description_en: Anonymous browsing and privacy protection
+      logo: https://www.torproject.org/static/images/favicon/favicon.ico
+      status: restricted
+      status_text: 部分地区受限
+      status_text_en: Restricted in Some Regions
+      languages:
+        - en
+        - zh
+        - fa
+        - ar
+      updated: 2026-04-30
+
+# 人权组织 | Human Rights Organizations
+- category: 人权组织
+  category_en: Human Rights Organizations
+  category_fa: سازمان‌های حقوق بشر
+  category_ar: منظمات حقوق الإنسان
+  icon: fa-hands-helping
+  resources:
+    - title: 国际特赦组织
+      title_en: Amnesty International
+      title_fa: عفو بین‌الملل
+      title_ar: منظمة العفو الدولية
+      url: https://www.amnesty.org/
+      description: 全球人权运动组织
+      description_en: Global human rights movement
+      logo: https://www.amnesty.org/favicon.ico
+      status: accessible
+      status_text: 可访问
+      status_text_en: Accessible
+      languages:
+        - zh
+        - en
+        - fa
+        - ar
+      updated: 2026-04-30
+      
+    - title: Human Rights Watch
+      title_en: Human Rights Watch
+      title_fa: دیده‌بان حقوق بشر
+      title_ar: هيومن رايتس ووتش
+      url: https://www.hrw.org/
+      description: 人权调查与倡导组织
+      description_en: Human rights research and advocacy organization
+      logo: https://www.hrw.org/favicon.ico
+      status: accessible
+      status_text: 可访问
+      status_text_en: Accessible
+      languages:
+        - zh
+        - en
+        - fa
+        - ar
+      updated: 2026-04-30
+
+# 安全通讯 | Secure Communication
+- category: 安全通讯
+  category_en: Secure Communication
+  category_fa: ارتباطات امن
+  category_ar: الاتصالات الآمنة
+  icon: fa-lock
+  resources:
+    - title: Signal
+      title_en: Signal
+      title_fa: سیگنال
+      title_ar: سيجنال
+      url: https://signal.org/
+      description: 端到端加密通讯应用
+      description_en: End-to-end encrypted messaging app
+      logo: https://signal.org/favicon.ico
+      status: accessible
+      status_text: 可访问
+      status_text_en: Accessible
+      languages:
+        - en
+      updated: 2026-04-30
+      
+    - title: Telegram
+      title_en: Telegram
+      title_fa: تلگرام
+      title_ar: تيليجرام
+      url: https://telegram.org/
+      description: 云端同步的即时通讯应用
+      description_en: Cloud-based instant messaging app
+      logo: https://telegram.org/favicon.ico
+      status: restricted
+      status_text: 部分地区受限
+      status_text_en: Restricted in Some Regions
+      languages:
+        - zh
+        - en
+        - fa
+        - ar
+      updated: 2026-04-30

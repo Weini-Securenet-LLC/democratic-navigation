@@ -1,0 +1,14 @@
+version: '3.8'
+
+services:
+  democratic-navigation:
+    image: klakegg/hugo:ext-alpine
+    container_name: democratic-navigation
+    volumes:
+      - .:/src
+    ports:
+      - "8080:1313"
+    command: server --bind 0.0.0.0
+    restart: unless-stopped
+    environment:
+      - HUGO_ENV=production
